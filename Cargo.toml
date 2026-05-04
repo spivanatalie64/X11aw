@@ -1,0 +1,16 @@
+[package]
+name = "x11aw"
+version = "0.1.0"
+edition = "2024"
+description = "AcreetionOS lightweight windowing and embedding abstraction layer"
+authors = ["Natalie"]
+license = "MIT OR Apache-2.0"
+repository = "https://gitlab.acreetionos.org/natalie/X11aw"
+
+[dependencies]
+x11-dl = "2.21.0"
+xcb = "1.7.0"
+wayland-client = "0.31.14"
+wayland-protocols = "0.32.12"
+raw-window-handle = "0.6.2"
+libc = "0.2.186"
